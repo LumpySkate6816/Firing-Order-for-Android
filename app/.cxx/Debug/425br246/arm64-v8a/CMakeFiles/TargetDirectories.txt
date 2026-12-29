@@ -1,0 +1,3 @@
+C:/Users/alexa/AndroidStudioProjects/firing-order-android/app/.cxx/Debug/425br246/arm64-v8a/CMakeFiles/firingorder.dir
+C:/Users/alexa/AndroidStudioProjects/firing-order-android/app/.cxx/Debug/425br246/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/Users/alexa/AndroidStudioProjects/firing-order-android/app/.cxx/Debug/425br246/arm64-v8a/CMakeFiles/rebuild_cache.dir

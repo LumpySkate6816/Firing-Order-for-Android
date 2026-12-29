@@ -1,0 +1,5 @@
+# ninja log v5
+1	18205	8202738614518137	CMakeFiles/firingorder.dir/engine_bridge.cpp.o	8f554093fec6bcf5
+18219	18999	8202738621419936	C:/Users/alexa/AndroidStudioProjects/firing-order-android/app/build/intermediates/cxx/Debug/425br246/obj/arm64-v8a/libfiringorder.so	b0950a4f45abc9fd
+16	6157	8202745842072713	CMakeFiles/firingorder.dir/engine_bridge.cpp.o	70e12e640e7a0c4f
+6158	6268	8202745843400897	C:/Users/alexa/AndroidStudioProjects/firing-order-android/app/build/intermediates/cxx/Debug/425br246/obj/arm64-v8a/libfiringorder.so	1c1b2a795274b79
