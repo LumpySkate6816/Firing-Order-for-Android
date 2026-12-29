@@ -9,11 +9,11 @@ Every engine sound is synthesized live from cylinder thermodynamics, valve timin
 ## Screenshots
 
 <p align="center">
-  <img src="media/screenshot-portrait.png" alt="Portrait Cockpit" height="440" />
+  <img src="media/screenshot-portrait.png" alt="Portrait Cockpit" width="430" />
   &nbsp;&nbsp;&nbsp;
-  <img src="media/screenshot-setup.png" alt="Car and Audio Setup" height="440" />
+  <img src="media/screenshot-setup.png" alt="Car and Audio Setup" width="430" />
   <br /><br />
-  <img src="media/screenshot-landscape.png" alt="Landscape Driving" width="460" />
+  <img src="media/screenshot-landscape.png" alt="Landscape Driving" width="876" />
   <br />
   <sub><em>Portrait Cockpit &bull; Car &amp; Audio Setup &bull; Landscape Driving</em></sub>
 </p>
